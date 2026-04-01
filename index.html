@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatWave Messenger | App Store Style Landing Page</title>
+    <meta
+      name="description"
+      content="ChatWave Messenger is an original app-store style landing page with app stats, screenshots, reviews, safety highlights, support details, and responsive SEO-ready HTML5 structure."
+    />
+    <meta
+      name="keywords"
+      content="app store page, messaging app landing page, responsive app detail page, HTML5, CSS3, SVG, Bootstrap, jQuery, JavaScript, SEO"
+    />
+    <meta name="author" content="SAMER SAEID" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#f5f8f2" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ChatWave Messenger | App Store Style Landing Page" />
+    <meta
+      property="og:description"
+      content="An original app marketplace detail page for a messaging app, with screenshots, reviews, and responsive design."
+    />
+    <meta property="og:site_name" content="ChatWave Messenger" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ChatWave Messenger | App Store Style Landing Page" />
+    <meta
+      name="twitter:description"
+      content="A sleek app-store style product page built with HTML5, CSS3, SVG, jQuery, JavaScript, and Bootstrap."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "ChatWave Messenger",
+        "applicationCategory": "CommunicationApplication",
+        "operatingSystem": "Android, iOS, Web",
+        "description": "An original messaging app detail page demo with screenshots, reviews, and trust signals.",
+        "author": {
+          "@type": "Person",
+          "name": "SAMER SAEID"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <div class="container-fluid shell-container">
+          <div class="topbar-inner">
+            <a class="brand" href="#top">
+              <span class="brand-badge">CW</span>
+              <span>App Gallery</span>
+            </a>
+            <div class="search-box">
+              <svg class="icon"><use href="icons.svg#search"></use></svg>
+              <input type="search" placeholder="Search apps, games, categories" />
+            </div>
+            <button class="btn btn-account" type="button">Sign in</button>
+          </div>
+        </div>
+      </header>
+
+      <main id="top" class="page-main">
+        <div class="container-fluid shell-container">
+          <section class="hero-card">
+            <div class="app-header">
+              <div class="app-icon">CW</div>
+              <div class="app-meta">
+                <h1>ChatWave Messenger</h1>
+                <p class="publisher">ChatWave Labs</p>
+                <span class="label-row">In-app purchases</span>
+              </div>
+            </div>
+
+            <div class="stat-strip">
+              <div class="stat-item">
+                <strong>4.8</strong>
+                <span>star rating</span>
+              </div>
+              <div class="stat-item">
+                <strong>18M</strong>
+                <span>reviews</span>
+              </div>
+              <div class="stat-item">
+                <strong>500M+</strong>
+                <span>downloads</span>
+              </div>
+              <div class="stat-item">
+                <strong>Rated 12+</strong>
+                <span>parental guidance</span>
+              </div>
+            </div>
+
+            <div class="cta-row">
+              <button id="installBtn" class="btn btn-install" type="button">Install</button>
+              <button id="wishlistBtn" class="btn btn-light-secondary" type="button">Add to wishlist</button>
+              <button class="btn btn-light-secondary" type="button">Share</button>
+            </div>
+
+            <div id="installMessage" class="install-message" aria-live="polite">
+              Ready to install on your favorite device.
+            </div>
+          </section>
+
+          <section class="screenshot-section">
+            <div class="section-head">
+              <div>
+                <span class="eyebrow">Preview</span>
+                <h2>App screenshots</h2>
+              </div>
+              <button id="shuffleShots" class="btn btn-light-secondary btn-sm" type="button">Shuffle</button>
+            </div>
+            <div id="screenshotRail" class="screenshot-rail">
+              <article class="shot-card shot-one"></article>
+              <article class="shot-card shot-two"></article>
+              <article class="shot-card shot-three"></article>
+              <article class="shot-card shot-four"></article>
+              <article class="shot-card shot-five"></article>
+            </div>
+          </section>
+
+          <section class="content-grid">
+            <div class="main-column">
+              <section class="panel-card">
+                <div class="section-head">
+                  <div>
+                    <span class="eyebrow">About this app</span>
+                    <h2>Fast messaging with calm design</h2>
+                  </div>
+                </div>
+                <p>
+                  ChatWave Messenger is a fictional communication app focused on private conversations,
+                  lightweight calling, shared moments, and streamlined connection across phones and desktop.
+                </p>
+                <ul class="bullet-list">
+                  <li>Private messaging with encrypted delivery across devices</li>
+                  <li>Voice and video calls designed for stable low-bandwidth performance</li>
+                  <li>Quick groups, disappearing notes, and visual status updates</li>
+                  <li>Simple onboarding with phone number or secure account sign-in</li>
+                </ul>
+              </section>
+
+              <section class="panel-card">
+                <div class="section-head">
+                  <div>
+                    <span class="eyebrow">Data safety</span>
+                    <h2>Your information, explained clearly</h2>
+                  </div>
+                </div>
+                <div class="safety-grid">
+                  <div class="safety-item">
+                    <strong>No data sold</strong>
+                    <span>Designed around direct service use, not data reselling.</span>
+                  </div>
+                  <div class="safety-item">
+                    <strong>Encrypted in transit</strong>
+                    <span>Messages and calls move through protected delivery channels.</span>
+                  </div>
+                  <div class="safety-item">
+                    <strong>Deletion requests supported</strong>
+                    <span>Account owners can request data removal from settings.</span>
+                  </div>
+                </div>
+              </section>
+
+              <section class="panel-card">
+                <div class="section-head">
+                  <div>
+                    <span class="eyebrow">What’s new</span>
+                    <h2>Latest release</h2>
+                  </div>
+                </div>
+                <p>
+                  New group labels, cleaner call handoff, faster media preview loading, and smoother voice-note playback.
+                </p>
+              </section>
+            </div>
+
+            <aside class="side-column">
+              <section class="panel-card review-panel">
+                <div class="section-head">
+                  <div>
+                    <span class="eyebrow">Ratings & reviews</span>
+                    <h2>What people say</h2>
+                  </div>
+                </div>
+                <div class="rating-summary">
+                  <strong>4.8</strong>
+                  <span>Average rating</span>
+                </div>
+                <div class="review-list">
+                  <article class="review-item">
+                    <h3>Fast and reliable</h3>
+                    <p>Easy to use, stable on weak connections, and the call quality is consistently solid.</p>
+                  </article>
+                  <article class="review-item">
+                    <h3>Clean interface</h3>
+                    <p>The layout feels lighter than most messaging apps and the status feed is simple.</p>
+                  </article>
+                  <article class="review-item">
+                    <h3>Great for groups</h3>
+                    <p>Group labels and voice-note support make it much easier to stay organized.</p>
+                  </article>
+                </div>
+              </section>
+
+              <section class="panel-card support-panel">
+                <div class="section-head">
+                  <div>
+                    <span class="eyebrow">App support</span>
+                    <h2>Support details</h2>
+                  </div>
+                </div>
+                <ul class="support-list">
+                  <li>Website: chatwave.example</li>
+                  <li>Email: support@chatwave.example</li>
+                  <li>Privacy policy available in-app</li>
+                </ul>
+              </section>
+            </aside>
+          </section>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container-fluid shell-container">
+          <div class="footer-inner">
+            <p>
+              <strong>SAMER SAEID</strong> Made by ♥️
+              <a href="https://bio.link/samer" target="_blank" rel="noopener noreferrer">
+                https://bio.link/samer
+              </a>
+            </p>
+            <p>Copyright SAMER SAEID</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="app.js"></script>
+  </body>
+</html>
